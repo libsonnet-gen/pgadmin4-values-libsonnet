@@ -1,0 +1,10 @@
+{
+  "description": "pgadmin4 Helm values jsonnet library",
+  "type": "helm",
+  "discover": {
+    "type": "helm",
+    "chart": "pgadmin4",
+    "repo": "https://helm.runix.net",
+    "versionLimit": 4
+  }
+}
